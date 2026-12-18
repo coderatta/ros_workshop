@@ -3,7 +3,8 @@
 <package format="3">
   <name>robo_description</name>
   <version>0.1.0</version>
-  <description>Modelo do robô do workshop (xacro com lidar, IMU e odômetro), usado pelas trilhas C++ e Python</description>
+  <description>Modelo do robô do workshop (xacro com lidar, IMU e odômetro), usado pelas trilhas C++
+    e Python</description>
   <maintainer email="grvillela@cos.ufrj.br">Gustavo Rocha Villela</maintainer>
   <license>MIT</license>
 
